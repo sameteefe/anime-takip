@@ -4,7 +4,9 @@
 
 **Canlı demo:** https://SITE-ADI.netlify.app
 
-![Ana sayfa](screenshots/ana-sayfa.png)
+![Ana sayfa](screenshots/1.png)
+
+![Anime ekleme](screenshots/2.png)
 
 ## Özellikler
 
