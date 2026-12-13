@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "@fontsource-variable/overpass";
+
+@theme {
+  --font-sans: "Overpass Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-page: #0b1622;
+  --color-panel: #151f2e;
+  --color-nav: #152232;
+  --color-field: #0b1622;
+  --color-muted: #8ba0b2;
+  --color-soft: #c9d7e3;
+  --color-accent: #3db4f2;
+}
+
+body {
+  @apply bg-page font-sans text-soft antialiased;
+}
