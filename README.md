@@ -2,7 +2,7 @@
 
 İzlediğim ve izlemeyi planladığım animeleri takip etmek için hazırladığım bir web uygulaması. Anime bilgileri ve kapak resimleri [AniList](https://anilist.co) API'sinden alınır. Anime ekleyebilir, listeleyebilir, düzenleyebilir ve silebilirsiniz. Veriler tarayıcının LocalStorage alanında saklanır, sayfa yenilense de kaybolmaz.
 
-**Canlı demo:** https://SITE-ADI.netlify.app
+**Canlı demo:** https://anime-takip.netlify.app
 
 ![Ana sayfa](screenshots/1.png)
 
